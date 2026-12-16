@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sidekick="https://samhurdphotography.com/epic-sidekick/updates" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Epic Sidekick Updates</title><link>https://www.patreon.com/samhurd</link><description>Updates for the complete Epic Sidekick Lightroom Classic plug-in.</description><item><title>Epic Sidekick 1.0.0 (905)</title><sparkle:version>905</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><sparkle:informationalUpdate></sparkle:informationalUpdate><link>https://www.patreon.com/posts/173481840</link><description>Speed Boost is now available to every paid tier. Turn it on in Supercharge to prepare previews for nearby RAW photos while you edit in Develop. Mobile Cull can keep uploading previews while you work in another app and catch up on phone edits when you return to Lightroom. New permission guides help you finish setup.
+--><rss xmlns:sidekick="https://samhurdphotography.com/epic-sidekick/updates" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Epic Sidekick Updates</title><link>https://www.patreon.com/samhurd</link><description>Updates for the complete Epic Sidekick Lightroom Classic plug-in.</description><item><title>Epic Sidekick 1.0.0 (906)</title><sparkle:version>906</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><sparkle:informationalUpdate></sparkle:informationalUpdate><link>https://www.patreon.com/posts/173481840</link><description>To install build 906, quit Lightroom Classic after the download finishes, then reopen it. Restart a second time only if prompted.
 
-After downloading, quit and reopen Lightroom Classic. If Sidekick asks you to restart Lightroom a second time, do so to finish loading the updated plug-in.
-</description><sidekick:archiveSignature>IiRHVQXKBh539n/ZHZ/43m08Jho97Vtnv9+T2vRp+1MHG8kJ5TXmoMMFKcn38Iq52MKcixPgjoeNDeh727mhDg==</sidekick:archiveSignature><sidekick:archiveLength>39692423</sidekick:archiveLength></item></channel></rss><!-- sparkle-signatures:
-edSignature: HqCjHMoT+EPKv6Arhj+mIBNfWaUkleKVK1mjEcmWbjBFbjjfQ5VXSZ8o1tZUZ2AgS8tDmLrmCc5AU1Bw5/4xCA==
-length: 1675
+For future updates, a gold restart reminder stays visible while you read What’s New. The toolbar arrow changes when it’s time to restart. If an installation fails, use Check Now to download a fresh copy.
+
+Coming from build 893? This update also includes Speed Boost for all paid tiers, background uploads in Mobile Cull and clearer Mac permission guides.
+</description><sidekick:archiveSignature>EEpBm74QRW2Xm4mxf1r8rShjKEbKY1rJiPckbKfa6NzGGsXpHimWsizd+PxT5YYbZpf7sOqhn4s+HqPA2CmjBA==</sidekick:archiveSignature><sidekick:archiveLength>39716582</sidekick:archiveLength></item></channel></rss><!-- sparkle-signatures:
+edSignature: vSQtgc909oHk3kDWIQhQ1XFikPHKZZ42F1Qi5V7zoa2aj7bUpYHIWCwdGmPSoCUDkEsevklkcnt6DKhwbeQVDw==
+length: 1691
 -->
