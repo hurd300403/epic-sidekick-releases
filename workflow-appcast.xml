@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sidekick="https://samhurdphotography.com/epic-sidekick/updates" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Epic Sidekick Updates</title><link>https://www.patreon.com/samhurd</link><description>Updates for the complete Epic Sidekick Lightroom Classic plug-in.</description><item><title>Epic Sidekick 1.0.0 (906)</title><sparkle:version>906</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><sparkle:informationalUpdate></sparkle:informationalUpdate><link>https://www.patreon.com/posts/173481840</link><description>To install build 906, quit Lightroom Classic after the download finishes, then reopen it. Restart a second time only if prompted.
+--><rss xmlns:sidekick="https://samhurdphotography.com/epic-sidekick/updates" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Epic Sidekick Updates</title><link>https://www.patreon.com/samhurd</link><description>Updates for the complete Epic Sidekick Lightroom Classic plug-in.</description><item><title>Epic Sidekick 1.0.0 (916)</title><sparkle:version>916</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><sparkle:informationalUpdate></sparkle:informationalUpdate><link>https://www.patreon.com/posts/173481840</link><description>After the download finishes, quit Lightroom Classic and reopen it to install build 916. Restart a second time only if prompted.
 
-For future updates, a gold restart reminder stays visible while you read What’s New. The toolbar arrow changes when it’s time to restart. If an installation fails, use Check Now to download a fresh copy.
+Mobile Cull can remove a cloud session while another session uploads. Unrelated edits no longer block removal. If the selected session has unsynced edits, Sidekick tells you what needs to finish. Your Lightroom originals stay in place.
 
-Coming from build 893? This update also includes Speed Boost for all paid tiers, background uploads in Mobile Cull and clearer Mac permission guides.
-</description><sidekick:archiveSignature>EEpBm74QRW2Xm4mxf1r8rShjKEbKY1rJiPckbKfa6NzGGsXpHimWsizd+PxT5YYbZpf7sOqhn4s+HqPA2CmjBA==</sidekick:archiveSignature><sidekick:archiveLength>39716582</sidekick:archiveLength></item></channel></rss><!-- sparkle-signatures:
-edSignature: vSQtgc909oHk3kDWIQhQ1XFikPHKZZ42F1Qi5V7zoa2aj7bUpYHIWCwdGmPSoCUDkEsevklkcnt6DKhwbeQVDw==
-length: 1691
+Memory Card Health now works offline without signing in. Checks and history are free. Quick Check has clearer Mac permission steps, and results separate card errors from speed observations.
+
+Sidekick also moves out of the way when you choose a source in Lightroom’s Import window, then returns to its previous position.
+</description><sidekick:archiveSignature>DEBooWAgK6EGtOXUYtN48ll+U33b94Hyqj5NPWMeypyldkwDBQ9lZaWsOeb8nKiaGFKiw29NgfXCrNS5p8CZAA==</sidekick:archiveSignature><sidekick:archiveLength>40008681</sidekick:archiveLength></item></channel></rss><!-- sparkle-signatures:
+edSignature: Go+1DUbV0wf2zjdFUObZzs/3db5LoHNWcKYm64OIav1nxzfqgAuKZF/2T74fDm0mwI6xJqctmW1sRtthr2g3Aw==
+length: 1889
 -->
